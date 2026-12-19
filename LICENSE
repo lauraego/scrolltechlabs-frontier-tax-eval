@@ -1,0 +1,10 @@
+Scroll Tech Labs LLC Public Evaluation & Research License
+Copyright (c) 2026 Scroll Tech Labs LLC. All rights reserved.
+
+Permission is granted to run, inspect, and benchmark models against the 3 public reproducer tasks
+included in this repository solely for evaluation, research, and vendor assessment.
+Commercial model training, redistribution, or production deployment of these environments or
+the full 85-task private catalog requires a commercial license from Scroll Tech Labs LLC.
+
+Full 85-task catalog & custom RL factory retainers: https://labs.scrolltechlabs.com
+Contact: laura@viralgrowthmedia.ai
